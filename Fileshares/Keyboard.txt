@@ -1,0 +1,7 @@
+Item Name: Keyboard
+Category: Digital Instrument
+Description: 88-key weighted digital piano featuring touch-sensitive keys and MIDI support.
+Accessories: Power adapter, sustain pedal, and sheet music stand.
+Condition: New
+Price: R11,999
+Stock: 2 units available

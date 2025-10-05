@@ -1,0 +1,7 @@
+Item Name: Bass Guitar
+Category: String Instrument
+Description: Four-string electric bass guitar with a maple neck and active pickups for rich tone.
+Color: Midnight Black
+Condition: New
+Price: R7,299
+Stock: 4 units available

@@ -1,0 +1,7 @@
+Item Name: Microphone
+Category: Audio Equipment
+Description: Professional condenser microphone suitable for vocals and podcast recording.
+Includes: Shock mount and pop filter.
+Condition: New
+Price: R2,199
+Stock: 10 units available

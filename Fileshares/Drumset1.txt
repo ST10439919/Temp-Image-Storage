@@ -1,0 +1,6 @@
+Item Name: Drumset 1
+Category: Musical Instrument
+Description: Full acoustic drum kit with five pieces including bass drum, snare, toms, hi-hat, and cymbals.
+Condition: New
+Price: R14,999
+Stock: 3 units available

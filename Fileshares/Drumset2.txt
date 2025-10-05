@@ -1,0 +1,7 @@
+Item Name: Drumset 2
+Category: Musical Instrument
+Description: Compact electronic drum kit ideal for home studios and quiet practice sessions.
+Includes: Drum pads, foot pedals, and control module with built-in sound presets.
+Condition: New
+Price: R9,499
+Stock: 5 units available
